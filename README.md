@@ -8,9 +8,9 @@ Este repositorio contiene la estructura de proyecto para el ejercicio de feedbac
 - Gestor de entorno: conda
 
 ## Instrucciones:
-Para poder ejecutar el notebook, se ha de ejecutar estas sentencias en la consola de Ubuntu dentro de WSL.
+Para poder ejecutar el notebook en local, hay que instalar conda en una distro de WSL (recomiendo Ubuntu) y se ha de ejecutar estas sentencias en la consola de tal distro.
 ```bash
 conda env create -f environment.yml
 conda activate ml-core
 ```
-Así se tendrá instalado y activado el entorno necesario para la ejecución.
+Luego, recomiendo usar la extensión WSL para VScode como IDE, y desde ahí seleccionar el kernel python creado (ml-core).
