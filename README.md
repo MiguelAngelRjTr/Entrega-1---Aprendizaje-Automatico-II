@@ -4,7 +4,7 @@ Este repositorio contiene la estructura de proyecto para el ejercicio de feedbac
 
 ## Entorno:
 
-- Sistema: Linux (WSL2)
+- Sistema: Linux WSL2 (opcional)
 - Gestor de entorno: conda
 
 ## Instrucciones:
