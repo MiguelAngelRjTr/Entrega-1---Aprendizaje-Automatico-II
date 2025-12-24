@@ -1,16 +1,27 @@
-# Entrega 1 - Aprendizaje Automatico II
+# **ENTREGA 1 - APRENDIZAJE AUTOMÁTICO II**
 
-Este repositorio contiene la estructura de proyecto para el ejercicio de feedback 1 de la asignatura Aprendizaje Automático II.
+## **1. Objetivo:** clasificación binaria de enfermedad cardiaca, definiendo como clase positiva aquellos pacientes con presencia de enfermedad (`num > 0`).
 
-## Entorno:
+## **2. Dataset:** Heart Disease UCI, de la plataforma Kaggle, URL: https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data.
 
-- Sistema: Linux WSL2 (opcional)
+## **3. Estructura:**
+
+- data/: contiene los datos originales (raw/) y procesados utilizados para el modelado (processed/).
+- figures/: contiene la visualización generada con *ydata-profiling* durante el análisis exploratorio, exportada desde el notebook.
+- notebooks/: contiene el notebook principal con el desarrollo completo del proyecto.
+- reports/: contiene el informe de análisis exploratorio de datos (EDA) en formato PDF.
+- results/: contiene el modelo final entrenado y serializado.
+- environment.ml-core.yml: fichero que define el entorno conda y las dependencias necesarias para ejecutar el proyecto.
+
+## **4. Reproducibilidad:**
+
 - Gestor de entorno: conda
+- Instrucciones:
 
-## Instrucciones:
-Para poder ejecutar el notebook en local, hay que instalar conda y lanzar desde conda promt estas sentencias.
-```bash
-conda env create -f environment.yml
-conda activate ml-core
-```
-Luego, si se usa VScode como IDE, seleccionar el kernel python creado (ml-core).
+    Ejecutar en conda prompt:
+
+    ```bash
+    conda env create -f environment.ml-core.yml
+    conda activate ml-core
+    ```
+    Luego, si se usa VScode como IDE, seleccionar el kernel python creado (ml-core).
