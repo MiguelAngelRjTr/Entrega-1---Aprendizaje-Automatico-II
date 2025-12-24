@@ -1,8 +1,12 @@
 # **ENTREGA 1 - APRENDIZAJE AUTOMÁTICO II**
 
-## **1. Objetivo:** clasificación binaria de enfermedad cardiaca, definiendo como clase positiva aquellos pacientes con presencia de enfermedad (`num > 0`).
+## **1. Objetivo:** 
 
-## **2. Dataset:** Heart Disease UCI, de la plataforma Kaggle, URL: https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data.
+Clasificación binaria de enfermedad cardiaca, definiendo como clase positiva aquellos pacientes con presencia de enfermedad (`num > 0`).
+
+## **2. Dataset:**
+
+ Heart Disease UCI, de la plataforma Kaggle, URL: https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data.
 
 ## **3. Estructura:**
 
